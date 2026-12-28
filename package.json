@@ -20,8 +20,8 @@
   },
   "homepage": "https://github.com/AdaptableTools/example-adaptable-with-parceljs#readme",
   "dependencies": {
-    "@adaptabletools/adaptable": "23.0.14",
-    "ag-grid-enterprise": "35.3.0"
+    "@adaptabletools/adaptable": "~24.1.0",
+    "ag-grid-enterprise": "~36.3.0"
   },
   "devDependencies": {
     "parcel": "2.15.4",
@@ -31,5 +31,11 @@
     "webpack": "^5.95.0",
     "webpack-cli": "^5.1.4",
     "terser-webpack-plugin": "^5.3.10"
+  },
+  "@parcel/resolver-default": {
+    "packageExports": true
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
   }
 }
